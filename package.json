@@ -1,0 +1,45 @@
+{
+  "name": "api-idempotency-key-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API idempotency-key documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-idempotency-key-doctor": "bin/api-idempotency-key-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-idempotency-key-doctor.js examples/good.md --min-score 85 && node bin/api-idempotency-key-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "idempotency",
+    "retries",
+    "payments",
+    "developer-experience",
+    "documentation",
+    "cli"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-idempotency-key-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-idempotency-key-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-idempotency-key-doctor#readme"
+}

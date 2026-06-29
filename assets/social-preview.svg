@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="70" y="70" width="1060" height="490" rx="34" fill="#111827" stroke="#10b981" stroke-width="4"/>
+  <text x="105" y="205" fill="#d1fae5" font-family="Arial, sans-serif" font-size="62" font-weight="700">api-idempotency-key-doctor</text>
+  <text x="120" y="292" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="34">Make retry docs safe for payments and writes.</text>
+  <text x="120" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">Idempotency-Key • TTL • 409 • retry • duplicate safety</text>
+  <text x="120" y="462" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="30">npx api-idempotency-key-doctor docs/idempotency.md</text>
+</svg>
